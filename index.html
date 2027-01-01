@@ -1,164 +1,232 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Riddham Acharya | Computer Engineering Student and Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Riddham Acharya, a Computer Engineering student at Kathmandu University, with projects in algorithms, campus software and networking."
+    />
+    <meta name="theme-color" content="#17392C" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
 
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Riddham Acharya</title>
-    <link rel="icon" href="images/fav.jpg" type="image/x-icon">
-    <link rel="stylesheet" href="style.css">
-</head>
+    <header class="site-header">
+      <div class="wrap bar">
+        <a class="logo" href="#top">Riddham Acharya</a>
+        <button
+          class="menu-btn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav"
+        >
+          Menu
+        </button>
+        <nav id="nav" aria-label="Main">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
 
-<body>
-    <!-- Navbar  -->
-    <nav class="nav">
-        <span class="name"> Riddham Acharya </span>
-        <div class="bar">
-            <ul>
-                <li id="n1">Home</li>
-                <li id="n2">About</li>
-                <li id="n3">Projects</li>
-                <li id="n4">Contact</li>
-            </ul>
-        </div>
-    </nav>
-
-    <!-- Home page  -->
-    <section class="hero" id="home">
-        <div class="hero-content">
-            <h1>Welcome to My Portfolio</h1>
-            <p>Design, Creativity, and Innovation</p>
-        </div>
-    </section>
-
-    <!-- About  -->
-    <section id="about">
-        <div class="about_container">
-            <div class="about_contents">
-                <!-- Image  -->
-                <section class="ImageSection">
-                    <img src="images/boy.jpg" alt="Picture">
-                </section>
-                <!-- Info  -->
-                <section class="InfoSection">
-                    <h1>About me</h1>
-                    <h2>Learning Web Developer</h2>
-                    <p>I am a student who is focusing in the tasks of learning new things daily. I often spend my times learning programming, designing websites, watching movies or reading books.</p>
-                    <p>I am always ready to learn new things from my life.</p>
-                    <div class="PersonalInfo">
-                        <div><span class="blder">Name: </span><span>Riddham Acharya</span></div>
-                        <div><span class="blder">Age: </span><span>17</span></div>
-                        <div><span class="blder">Email: </span><span>myselfriddham@gmail.com</span></div>
-                        <div><span class="blder">Address: </span><span>Tilottama-15,Rupandehi</span></div>
-                        <div class="button">
-                            <button>Download CV</button>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- Skills  -->
-                <section class="SkillSection">
-                    <div class="skill">
-                        <div class="subject">HTML</div>
-                        <div class="progress_bar"><div class="progress_line" value="97%" style ="max-width: 97%;"></div>
-                    </div></div>
-                    <div class="skill">
-                        <div class="subject">Web Designing</div>
-                        <div class="progress_bar"><div class="progress_line" value="75%" style ="max-width: 75%;"></div>
-                    </div></div>
-                    <div class="skill">
-                        <div class="subject">CSS</div>
-                        <div class="progress_bar"><div class="progress_line" value="82%" style ="max-width: 82%;"></div>
-                    </div></div>
-                    <div class="skill">
-                        <div class="subject">JavaScript</div>
-                        <div class="progress_bar"><div class="progress_line" value="56%" style ="max-width: 56%;"></div>
-                    </div>
-                </section>
-            </div>
-
-        </div>
-    </section>
-    <hr>
-<!-- Projects  -->
-<section class="projects" id="projects">
-    <header>
-        <h1>My Projects</h1>
-      </header>
-      <div class="projects-container">
-        <div class="project-card">
-          <img src="images/1.jpg" alt="Project 1 Image" class="project-image">
-          <h2>Tilottama Website</h2>
-          <p>I created a website for our college as a part of our web-development training.</p>
-          <a href="https://riddhamacharya.github.io/Tilottama-Website/" class="project-link" target="_blank">View Project</a>
-        </div>
-        <div class="project-card">
-          <img src="images/food.png" alt="Project 2 Image" class="project-image">
-          <h2>Food Delivery Website</h2>
-          <p>While I was learning HTML,CSS I developed this basic food website</p>
-          <a href="https://riddhamacharya.github.io/FoodDeliveryWebsite/" class="project-link" target="_blank">View Project</a>
-        </div>
-        <div class="project-card">
-            <img src="images/gym.jpg" alt="Project 3 Image" class="project-image">
-            <h2>Gym Website</h2>
-            <p>The first website I created while I was in my learning phase.</p>
-            <a href="https://riddhamacharya.github.io/GymWebsite/" class="project-link" target="_blank">View Project</a>
+    <main id="main">
+      <section class="hero wrap" id="top">
+        <div>
+          <h1>Riddham Acharya</h1>
+          <p class="role">Computer Engineering Student &amp; Developer.</p>
+          <p class="intro">
+            I am a Computer Engineering student interested in software
+            development, algorithms, and intelligent systems. I enjoy
+            understanding how things work, solving problems, and building
+            projects that help me learn through practice.
+          </p>
+          <div class="actions">
+            <a class="btn btn-solid" href="#projects">View Projects</a>
+            <a class="btn" href="#contact">Contact Me</a>
           </div>
         </div>
-</section>
-<hr>
-<!-- Contact me  -->
-<section id="contact">
-    <div class="container">
-        <h1>Contact Me</h1>
-        <form action="#" method="post">
-            <label for="name">Name:</label>
-            <input type="text" id="name" name="name" placeholder="Your full name" required>
+        <!-- Decorative graph with one highlighted path -->
+        <svg class="graph" viewBox="0 0 320 280" aria-hidden="true">
+          <path
+            class="edge"
+            d="M40 220L70 90L170 40L280 80L250 200L140 240L40 220M70 90L160 140L280 80M160 140L140 240M170 40L160 140L250 200"
+          />
+          <path class="route" d="M40 220L140 240L160 140L280 80" />
+          <g class="node">
+            <circle cx="70" cy="90" r="9" />
+            <circle cx="170" cy="40" r="9" />
+            <circle cx="250" cy="200" r="9" />
+            <circle cx="140" cy="240" r="9" />
+            <circle cx="160" cy="140" r="9" />
+          </g>
+          <circle class="start" cx="40" cy="220" r="12" />
+          <circle class="goal" cx="280" cy="80" r="12" />
+        </svg>
+      </section>
 
-            <label for="email">Email:</label>
-            <input type="email" id="email" name="email" placeholder="Your email address" required>
-
-            <label for="message">Message:</label>
-            <textarea id="message" name="message" rows="4" placeholder="Your message" required></textarea>
-
-            <button type="submit">Send Message</button>
-        </form>
-
-        <div class="contact-info">
-            <p>You can also reach me at:</p>
-            <p>Email: <a href="/">myselfriddham@gmail.com</a></p>
-            <p>Phone: <a href="/">+977 9800000000</a></p>
+      <section class="section wrap split" id="about">
+        <h2>About</h2>
+        <div>
+          <p>
+            I like learning by building: taking an idea, working out how its
+            parts fit together, and improving it as I understand more. My
+            current interests are software engineering, data structures and
+            algorithms, artificial intelligence and machine learning, backend
+            development, and cloud computing.
+          </p>
+          <dl>
+            <dt>Education</dt>
+            <dd>
+              BE Computer Engineering (studying), Kathmandu University,
+              Dhulikhel
+            </dd>
+          </dl>
         </div>
-    </div>
-</section>
+      </section>
 
-<!-- Footer  -->
-<footer class="footer">
-    <div class="footer-content">
-        <div class="footer-logo">
-            <h2>Riddham Acharya</h2>
-            <p>Learning Developer</p>
+      <section class="section wrap split" id="projects">
+        <h2>Projects</h2>
+        <div>
+          <article class="project green">
+            <h3>GraphPath</h3>
+            <p>
+              An interactive graph algorithm visualizer exploring pathfinding
+              algorithms and fundamental data structures. Features BFS, DFS, and
+              A* exploration, alongside singly and doubly linked list
+              implementations.
+            </p>
+            <p class="tech">React, JavaScript, Data Structures & Algorithms</p>
+            <a
+              href="https://github.com/RiddhamAcharya/GraphPath"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View on GitHub ↗
+            </a>
+          </article>
+
+          <article class="project marigold">
+            <h3>CampusFeed</h3>
+            <p>
+              A campus-focused platform designed to help students discover
+              university events and activities. Built as a collaborative
+              software development project.
+            </p>
+            <p class="tech">C++, Qt, SQLite, CMake</p>
+            <a
+              href="https://github.com/RiddhamAcharya/CampusFeed"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View on GitHub ↗
+            </a>
+          </article>
         </div>
-        <div class="footer-links">
+      </section>
+      ```
+
+      <section class="section wrap split" id="skills">
+        <h2>Skills</h2>
+        <div>
+          <p>Technologies I work with or am currently learning.</p>
+          <div class="skills">
+            <div>
+              <h3>Programming Languages</h3>
+              <ul>
+                <li>C</li>
+                <li>C++</li>
+                <li>Python</li>
+                <li>JavaScript</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Web Development</h3>
+              <ul>
+                <li>React</li>
+                <li>Node.js</li>
+                <li>Express.js</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Databases</h3>
+              <ul>
+                <li>MongoDB</li>
+                <li>SQL</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Tools</h3>
+              <ul>
+                <li>Git</li>
+                <li>GitHub</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="wrap split">
+          <h2>Contact</h2>
+          <div>
+            <p>
+              Want to talk about a project or something you are learning? Get in
+              touch.
+            </p>
             <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-                <li><a href="https://github.com/RiddhamAcharya" target="_blank">GitHub</a></li>
+              <!-- Replace [YOUR_EMAIL] in both places -->
+              <li>
+                <span>Email</span>
+                <a href="mailto:[myselfriddham@gmail.com]"
+                  >myselfridham@gmail.com</a
+                >
+              </li>
+              <li>
+                <span>GitHub</span>
+                <a
+                  href="https://github.com/RiddhamAcharya"
+                  target="_blank"
+                  rel="noopener"
+                  >Riddham Acharya</a
+                >
+              </li>
+              <!-- Replace [YOUR_LINKEDIN] with your full https:// profile URL -->
+              <li>
+                <span>LinkedIn</span>
+                <a
+                  href="https://www.linkedin.com/in/riddhamacharya"
+                  target="_blank"
+                  rel="noopener"
+                  >Riddham Acharya</a
+                >
+              </li>
             </ul>
+          </div>
         </div>
-        <div class="footer-socials">
-            <a href="https://instagram.com/acharya_riddham" target="_blank">Instagram</a>
-        </div>
-    </div>
-    <div class="footer-bottom">
-        <p>&copy; 2025 Riddham Acharya. All Rights Reserved.</p>
-    </div>
-</footer>
+      </section>
+    </main>
 
-<script src="script.js"></script>
-</body>
+    <footer>
+      <div class="wrap bar">
+        <p>© 2027 Riddham Acharya</p>
+        <a
+          href="https://github.com/RiddhamAcharya"
+          target="_blank"
+          rel="noopener"
+          >GitHub</a
+        >
+      </div>
+    </footer>
 
+    <script src="js/script.js"></script>
+  </body>
 </html>
